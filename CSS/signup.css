@@ -1,0 +1,190 @@
+/* Start Global Rules */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Work Sans", sans-serif;
+}
+
+/* End Global Rules */
+
+
+/* Start Variables */
+:root {
+    --main-colour: #57b846;
+}
+
+/* End Variables */
+
+
+/* Background */
+body {
+    background: linear-gradient(-135deg, #c850c0, #4158d0);
+}
+
+
+/* Main Box */
+.box {
+    background-color: white;
+    min-height: calc(100vh - 30px);
+    width: 68%;
+    margin: 15px auto;
+    border-radius: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 50px;
+    overflow: hidden;
+}
+
+img {
+    max-width: 100%;
+    flex: 1;
+}
+
+.content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    flex: 1;
+}
+
+
+/* Title */
+.content h1 {
+    color: #333;
+    font-size: 28px;
+    font-weight: 800;
+}
+
+
+/* Form */
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.form form {
+    display: flex;
+    gap: 13px;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Input Wrapper */
+.input-box {
+    width: 300px;
+    height: 50px;
+    background-color: #e6e6e6;
+    border-radius: 30px;
+    position: relative;
+    transition: 0.3s;
+}
+
+/* Input */
+.input-box input {
+    width: 100%;
+    height: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    padding-left: 55px;
+    border-radius: 30px;
+    font-size: 14px;
+}
+
+/* Hide placeholder on focus */
+.input-box input:focus::placeholder {
+    opacity: 0;
+    transition: 0.3s;
+}
+
+/* Icon */
+.input-box i {
+    position: absolute;
+    top: 50%;
+    left: 30px;
+    transform: translateY(-50%);
+    color: #666;
+    transition: 0.7s;
+}
+
+/* Change icon */
+
+.input-box:focus-within i {
+    color: var(--main-colour);
+    left: 20px;
+}
+
+/* Button */
+.button button {
+    width: 300px;
+    height: 45px;
+    border: none;
+    background: var(--main-colour);
+    border-radius: 25px;
+    font-size: 15px;
+    color: #fff;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.7s;
+}
+
+.button button:hover {
+    background: black;
+}
+
+/* Create Account */
+.create {
+    margin-top: 20px;
+}
+
+.create a {
+    text-decoration: none;
+    color: #666;
+    font-size: 13px;
+    transition: .3s;
+}
+
+.create a:hover {
+    color: #57b846;
+}
+
+
+/* Responsive */
+@media (max-width: 1115px) {
+    .box {
+        width: 95%;
+    }
+}
+
+@media (max-width: 992px) {
+    img {
+        max-width: 50%;
+    }
+}
+
+@media (max-width: 766px) {
+    img {
+        display: none;
+    }
+
+    .form,
+    .form form,
+    .form form .input-box,
+    .button,
+    .button button {
+        width: 100%;
+    }
+}
